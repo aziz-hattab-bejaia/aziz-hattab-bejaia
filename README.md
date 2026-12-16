@@ -1,16 +1,33 @@
-## Hi there 👋
+# Aziz Hattab
 
-<!--
-**aziz-hattab-bejaia/aziz-hattab-bejaia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Master 2 student in Network Administration & Security
+Université Abderrahmane Mira de Béjaïa, Algeria
 
-Here are some ideas to get you started:
+**Interests:** Wireless Networks, D2D Control
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- pharma-app: medication management web app
+- Sentiment-Analysis-EduRABSA: BERT + BiLSTM + Attention
+- Spam-Sentiment-BERT: spam detection and sentiment analysis
+
+## Certifications & Training
+
+**Networking**
+- CCNA (ESGI Béjaïa)
+- Computer Communications and Networks
+- Networking Basics
+- Networking Devices and Initial Configuration
+- Network Addressing and Basic Troubleshooting
+- Network Support and Security
+- Network Technician Career Path
+- Packet Tracer
+
+**Cybersecurity**
+- Fortinet NSE 1, NSE 2, NSE 3
+- Ethical Hacker
+- Network Defense
+- Network Security (Research Center, Targa, Béjaïa)
+
+**Programming & AI**
+- Python, C++, JavaScript
+- Artificial Intelligence
