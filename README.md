@@ -1,9 +1,14 @@
 # Aziz Hattab
 
-Master 2 student in Network Administration & Security
+Master 2 student in Network Administration & Security  
 Université Abderrahmane Mira de Béjaïa, Algeria
 
-**Interests:** Wireless Networks, D2D Control
+**Interests:** Wireless Networks, D2D Control, Cybersecurity
+
+## Connect with me
+- [LinkedIn](https://www.linkedin.com/in/aziz-hattab-bejaia/)
+- [ResearchGate](https://www.researchgate.net/profile/Aziz-Hattab)
+- [Bayt.com](https://people.bayt.com/aziz-hattab-93974394/)
 
 ## Projects
 - pharma-app: medication management web app
