@@ -6,6 +6,7 @@ Université Abderrahmane Mira de Béjaïa, Algeria
 **Interests:** Wireless Networks, D2D Control, Cybersecurity
 
 ## Connect with me
+- [Portfolio](https://aziz-hattab.netlify.app)
 - [LinkedIn](https://www.linkedin.com/in/aziz-hattab-bejaia/)
 - [ResearchGate](https://www.researchgate.net/profile/Aziz-Hattab)
 - [Bayt.com](https://people.bayt.com/aziz-hattab-93974394/)
